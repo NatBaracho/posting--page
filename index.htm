@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Postagem Profissional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <section class="sessao-formulario">
+            <h1>Criar novo Post</h1>
+            <form id="form-post">
+                <div class="input-group">
+                    <label for="titulo-input">Título do Post</label>
+                    <input type="text" id="titulo-input" required placeholder="Ex: Novidades na área tech..." aria-label="Digite o título">
+                </div>
+
+                <div class="input-group">
+                    <label for="conteudo-input">No que você está pensando?</label>
+                    <textarea id="conteudo-input" rows="4" required placeholder="Escreva o conteúdo do seu post aqui..." aria-label="Digite o conteúdo"></textarea>
+                </div>
+
+                <button type="submit" id="btn-submit">
+                    <span class="btn-text">Publicar</span>
+                    <span class="loader" style="display: none;"></span>
+                </button>
+            </form>
+        </section>
+
+        <section class="sessao-resultado" id="feed-container" style="display: none;">
+            <h2>Último Post</h2>
+            <article class="card-post">
+                <h3 id="renderizador-titulo"></h3>
+                <p id="renderizador-conteudo"></p>
+            </article>
+        </section>
+    </main>
+
+    <div id="toast-notificacao" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
