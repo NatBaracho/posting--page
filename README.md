@@ -28,4 +28,10 @@ A aplicação permite que o usuário digite um título e um conteúdo, enviando 
 
 1. Faça o clone deste repositório na sua máquina local:
    ```bash
-   git clone [https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git](https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git)
+   git clone https://github.com/NatBaracho/posting--page.git
+   ```
+2. Abra o arquivo `index.htm` no navegador. É preciso estar conectado à internet, por causa da API.
+
+## 👤 Autor
+
+**Natã Baracho** · [LinkedIn](https://www.linkedin.com/in/nat%C3%A3-baracho-7a997934a) · [GitHub](https://github.com/NatBaracho)
